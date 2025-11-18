@@ -1,0 +1,1 @@
+8PSK, Trece Banda, fc=20...90, SRRC, alpha=0.77, RSZ=10...50, sincro purt, L=30...300, K= 6...90
